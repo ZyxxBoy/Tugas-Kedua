@@ -15,7 +15,8 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color: #2173e8; /* Blue Theme */
+    background-color: #2173e8;
+    /* Blue Theme */
     padding: 15px 40px;
     color: white;
 }
@@ -71,13 +72,13 @@ body {
 }
 
 .hero-image {
-    width: 50%;
+    width: 25%;
 }
 
 .hero-image img {
-    width: 100%;
+    width: 75%;
     border-radius: 10px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
     background-color: #f5f5f5;
     object-fit: cover;
 }
@@ -137,7 +138,7 @@ body {
     border-radius: 10px;
     overflow: hidden;
     background-color: white;
-    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
 }
 
 .card img {
