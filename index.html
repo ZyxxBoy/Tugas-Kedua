@@ -5,114 +5,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Profil Website</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: Arial, sans-serif;
-        }
-
-        body {
-            background: #f5f5f5;
-        }
-
-        /* Navbar */
-        nav {
-            display: flex;
-            justify-content: space-between;
-            padding: 10px 20px;
-            background: #eee;
-            border-bottom: 1px solid #ccc;
-        }
-
-        nav a {
-            margin-left: 15px;
-            text-decoration: none;
-            color: black;
-        }
-
-        /* Hero */
-        .hero {
-            display: flex;
-            justify-content: space-between;
-            padding: 20px;
-            border-bottom: 2px solid #aaa;
-        }
-
-        .hero-text {
-            width: 60%;
-        }
-
-        .hero-img {
-            width: 35%;
-            height: 200px;
-            background: #ccc;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: #777;
-            font-size: 24px;
-        }
-
-        /* About */
-        .about {
-            text-align: center;
-            padding: 20px;
-            border-bottom: 2px solid #aaa;
-        }
-
-        .about-box {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 10px;
-            margin-top: 20px;
-        }
-
-        .box {
-            background: #ddd;
-            padding: 15px;
-        }
-
-        /* Portfolio */
-        .portfolio {
-            text-align: center;
-            padding: 20px;
-        }
-
-        .portfolio-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 15px;
-            margin-top: 20px;
-        }
-
-        .card {
-            background: white;
-            border: 1px solid #ccc;
-            padding: 10px;
-        }
-
-        .img-placeholder {
-            height: 120px;
-            background: #ccc;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: #777;
-        }
-    </style>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
     <!-- Navbar -->
-    <nav>
-        <div>Brand</div>
-        <div>
+    <nav class="navbar">
+        <div class="brand">Brand</div>
+        <div class="nav-links">
             <a href="#">Header</a>
             <a href="#">Biodata</a>
-            <a href="#">Portfolio</a>
+            <a href="#">Portofolio</a>
         </div>
     </nav>
 
@@ -121,51 +25,65 @@
         <div class="hero-text">
             <h2>Selamat Datang di Website Saya</h2>
             <p>Ini adalah contoh header dengan dua kolom. Kolom kiri berisi teks seperti ini.</p>
-            <br>
-            <a href="#">Pelajari Lebih Lanjut</a>
+            <a href="#" class="btn">Pelajari Lebih Lanjut</a>
         </div>
-        <img class="hero-img" src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Pemain Sepak Bola" style="object-fit: cover; padding: 0;">
+        <div class="hero-image">
+            <img src="file:///C:/Users/USER/.gemini/antigravity/brain/5f520335-c2ad-4fe5-a158-c19f7e153e7c/naruto_hero_image_1777467870295.png"
+                alt="Naruto Hero">
+        </div>
     </section>
 
-    <!-- About -->
+    <!-- About Me -->
     <section class="about">
-        <h2>About Me</h2>
-        <p>A brief introduction about myself</p>
+        <h2 class="section-title">About Me</h2>
+        <p class="section-subtitle">A brief introduction about myself</p>
 
-        <div class="about-box">
-            <div class="box">Full Name</div>
-            <div class="box">Education</div>
-            <div class="box">Pekerjaan</div>
-            <div class="box">Contact</div>
-            <div class="box">Hobi</div>
-            <div class="box">Alamat</div>
+        <div class="about-grid">
+            <div class="about-item"><strong>Full Name:</strong> Nauval</div>
+            <div class="about-item"><strong>Education:</strong> S1 Informatika</div>
+            <div class="about-item"><strong>Pekerjaan:</strong> Programmer</div>
+            <div class="about-item"><strong>Contact:</strong> nauval@example.com</div>
+            <div class="about-item"><strong>Hobi:</strong> Membaca, Coding</div>
+            <div class="about-item"><strong>Alamat:</strong> Jakarta</div>
         </div>
     </section>
 
-    <!-- Portfolio -->
+    <!-- Portofolio -->
     <section class="portfolio">
-        <h2>Portfolio</h2>
+        <h2 class="section-title">Portofolio</h2>
 
         <div class="portfolio-grid">
             <div class="card">
-                <div class="img-placeholder">350 x 200</div>
-                <h4>Proyek 1</h4>
-                <p>Deskripsi proyek 1.</p>
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                    alt="Proyek 1">
+                <div class="card-body">
+                    <h3>Proyek 1</h3>
+                    <p>Deskripsi proyek 1.</p>
+                </div>
             </div>
-
             <div class="card">
-                <div class="img-placeholder">350 x 200</div>
-                <h4>Proyek 2</h4>
-                <p>Deskripsi proyek 2.</p>
+                <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                    alt="Proyek 2">
+                <div class="card-body">
+                    <h3>Proyek 2</h3>
+                    <p>Deskripsi proyek 2.</p>
+                </div>
             </div>
-
             <div class="card">
-                <div class="img-placeholder">350 x 200</div>
-                <h4>Proyek 3</h4>
-                <p>Deskripsi proyek 3.</p>
+                <img src="https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                    alt="Proyek 3">
+                <div class="card-body">
+                    <h3>Proyek 3</h3>
+                    <p>Deskripsi proyek 3.</p>
+                </div>
             </div>
         </div>
     </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>Nauval.</p>
+    </footer>
 
 </body>
 
